@@ -1,0 +1,1 @@
+﻿Generate a changelog for $ARGUMENTS. Read git history, categorize changes, suggest semver version, and output in Keep a Changelog format.
